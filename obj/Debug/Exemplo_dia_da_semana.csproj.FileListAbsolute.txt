@@ -1,0 +1,7 @@
+U:\c#\Exemplo_dia_da_semana\bin\Debug\Exemplo_dia_da_semana.exe.config
+U:\c#\Exemplo_dia_da_semana\bin\Debug\Exemplo_dia_da_semana.exe
+U:\c#\Exemplo_dia_da_semana\bin\Debug\Exemplo_dia_da_semana.pdb
+U:\c#\Exemplo_dia_da_semana\obj\Debug\Exemplo_dia_da_semana.csproj.AssemblyReference.cache
+U:\c#\Exemplo_dia_da_semana\obj\Debug\Exemplo_dia_da_semana.csproj.CoreCompileInputs.cache
+U:\c#\Exemplo_dia_da_semana\obj\Debug\Exemplo_dia_da_semana.exe
+U:\c#\Exemplo_dia_da_semana\obj\Debug\Exemplo_dia_da_semana.pdb
